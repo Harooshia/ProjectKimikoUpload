@@ -1,0 +1,14 @@
+# Core Dependencies for Kimiko AI Companion
+
+# GUI Framework
+customtkinter>=5.2.0
+pillow>=10.0.0
+
+# Memory & Processing
+psutil>=5.9.0
+pynput>=1.7.6
+pygetwindow>=0.0.9
+pywin32>=305
+
+# Web Framework
+flask>=2.3.0
